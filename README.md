@@ -1,4 +1,4 @@
-# Review-M11-Drajat-
+# Review-M11-Drajat
 # Review Paper dan GitHub: Deteksi Penyakit Tanaman dari Foto Daun
 
 **Nama:** Drajat Maolana Sutikno
